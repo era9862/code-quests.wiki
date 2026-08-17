@@ -1,0 +1,14 @@
+First quick project that generates a band name based on the city the user live in and user's pet name.
+
+What does the project do:
+1. A welcome to band generator message.
+2. What city do you live in prompt come up, user enters their answer under the question.
+3. What is your pet's name prompt comes next, user enters their answer under the question.
+4. Band generator creates a band name with a message: "Your band name is "..."
+
+Skills:
+* input()
+* print()
+* organization
+> * comments 
+> * adding a cover comment to describe page
