@@ -12,3 +12,6 @@ Skills:
 * organization
 > * comments 
 > * adding a cover comment to describe page
+
+What I learned:
+* In the input() function, add \n so the user enter their answer next line instead of next to it
