@@ -18,6 +18,7 @@ Skills:
 * input()
 * print()
 * used f"...{variable}" in print statements so we can use the variables in the messages
+* used basic math operations like addition, multiplication, and division 
 * used format() to round exact amount of decimals
 * organization
 > * comments
