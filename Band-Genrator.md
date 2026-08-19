@@ -8,10 +8,15 @@ What does the project do:
 
 Display:
 Welcome to the Band Name Generator
+
 What is the name of the city you live in?
+
 _Boston_
+
 What is the name of your pet?
+
 _Rocky_
+
 Your band name could be BostonRocky
 
 Skills:
