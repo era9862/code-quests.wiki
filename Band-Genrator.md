@@ -9,6 +9,7 @@ What does the project do:
 Skills:
 * input()
 * print()
+* used f"...{variable}" in print statements so we can use the variables in the messages
 * organization
 > * comments 
 > * adding a cover comment to describe page
