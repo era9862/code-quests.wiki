@@ -1,7 +1,6 @@
 Created a tipping calculator for users to know how much to pay for. 
 
-What does the project do:
-
+# What does the project do:
 1. A welcome to tipping calculator message.
 2. Ask couple of questions to know how much to pay for:
 > * What the total bill was?
@@ -14,7 +13,15 @@ What does the project do:
 > * divide the total bill with tip by the amount of people splitting: `total_bil_with_tip / total_people`
 4. A message displays" Each person pays ${cost}"
 
-Skills:
+# Display
+Welcome to the Tip Calculator  
+What was the total bill? $_100_  
+What percentage of the tip would you like to give? %_20_  
+How many people are you splitting? _5_  
+Each person should pay $24.00
+
+***
+# Skills:
 * input()
 * print()
 * used f"...{variable}" in print statements so we can use the variables in the messages
@@ -23,6 +30,6 @@ Skills:
 * organization
 > * comments
 > * adding a cover comment to describe page
-
-What I learned:
+***
+# What I learned:
 Used the format() function to display the exact amount of decimal places. For example, for money you would like 2 decimals places even it does not have change ($24.00)
