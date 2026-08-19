@@ -4,14 +4,14 @@ What does the project do:
 
 1. A welcome to tipping calculator message.
 2. Ask couple of questions to know how much to pay for:
-* What the total bill was?
-* What percentage would you like to tip?
-* How many people would like to split the bill?
+> * What the total bill was?
+> * What percentage would you like to tip?
+> * How many people would like to split the bill?
 3. Does an equation to the total cost for each person
-* convert percentage to decimals: `tip * percent / 100`
-* get the tip amount from bill: `tip_decimal * total_bill cost`
-* add the tip to bill: `total_bill_cost + tip_amount`
-* divide the total bill with tip by the amount of people splitting: `total_bil_with_tip / total_people`
+> * convert percentage to decimals: `tip * percent / 100`
+> * get the tip amount from bill: `tip_decimal * total_bill cost`
+> * add the tip to bill: `total_bill_cost + tip_amount`
+> * divide the total bill with tip by the amount of people splitting: `total_bil_with_tip / total_people`
 4. A message displays" Each person pays ${cost}"
 
 Skills:
