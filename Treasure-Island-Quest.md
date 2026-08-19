@@ -27,6 +27,7 @@ Fell into the hole. Game Over
 * creating a small game
 * input()
 * print()
+* .lower() so all characters are in lowercase to ensure the computer knows what the next quest is 
 * if/else statements
 * organization
 > * comments 
