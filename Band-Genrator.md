@@ -6,6 +6,14 @@ What does the project do:
 3. What is your pet's name prompt comes next, user enters their answer under the question.
 4. Band generator creates a band name with a message: "Your band name is "..."
 
+Display:
+Welcome to the Band Name Generator
+What is the name of the city you live in?
+_Boston_
+What is the name of your pet?
+_Rocky_
+Your band name could be BostonRocky
+
 Skills:
 * input()
 * print()
